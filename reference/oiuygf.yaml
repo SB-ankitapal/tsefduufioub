@@ -4,6 +4,7 @@ x-stoplight:
 info:
   title: oiuygf
   version: '1.0'
+  description: testung proces
 servers:
   - url: 'http://localhost:3000'
 paths:
