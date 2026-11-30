@@ -1,0 +1,11 @@
+title: model0987
+x-stoplight:
+  id: zg007vlyhxc0s
+x-tags:
+  - tag0-876
+type: object
+properties:
+  id:
+    type: string
+    x-stoplight:
+      id: yfmue42xxllnk
