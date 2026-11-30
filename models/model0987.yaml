@@ -4,8 +4,25 @@ x-stoplight:
 x-tags:
   - tag0-876
 type: object
+description: model09876
 properties:
   id:
     type: string
     x-stoplight:
       id: yfmue42xxllnk
+  kjghhfh:
+    type: string
+    x-stoplight:
+      id: x5n274dfpvewh
+  ihgjhgj:
+    type: string
+    x-stoplight:
+      id: l65b13u88i5g1
+  jhhyg:
+    type: string
+    x-stoplight:
+      id: 50xebgdu6nyk1
+  jhjgj:
+    type: string
+    x-stoplight:
+      id: dvzlxenr49lq3
